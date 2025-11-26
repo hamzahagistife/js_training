@@ -8,3 +8,4 @@ console.log(a + b);
 console.log("hamza superrrr ...")
 
 console.log("hello biches")
+let num1 = 10 
